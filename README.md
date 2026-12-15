@@ -87,3 +87,14 @@ Nasıl kuracaksın:
 3. Kur
 
 İstersen Play Store sürümünü bekleyebilirsin.
+
+
+
+## 🙏 Destekleri İçin Teşekkür Sunarız
+
+Özellikle;
+- **Elif Hocama,**
+- **Baki Abime,**
+- **ve Aileme,**
+
+Destekleri için teşekkür sunarız. Siz olmasaydınız NETA olmazdı. İyi ki varsınız. 🇹🇷
