@@ -3,6 +3,18 @@ TR: "NETA - İnternet yokken bile çalışan Afet Yardımcısı."
 
 Licensed under Apache 2.0 - Copyright 2026 Mete KÖSEMAN
 
+
+# NETA - Afet Yardımcısı
+
+## 📥 İNDİRMEK İÇİN BURAYA TIKLA
+### 👉 [TABLET / TELEFON İÇİN İNDİR - NETA AI_v3.0.apk](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA%20AI_v3.0.apk)
+
+**Nasıl kurulur?**
+1. Yukarıdaki linke bas
+2. İndikten sonra bildirime bas
+3. "Bilinmeyen kaynaklara izin ver" de
+4. "Yükle" de, bitti!
+
 ---
 
 ## Temel Afet Özellikleri / Core Disaster Features
