@@ -42,3 +42,36 @@ Açılış çıktısı: `NETA Afet Yardımcısı - Hazır`
 
 Licensed under Apache 2.0 - Copyright 2026 Mete KÖSEMAN. Ayrıntılar için `LICENSE` dosyasına bakınız.
 
+## ⚠️ Why does it say "Virus / Unknown Source"?
+
+This is normal. This APK is not from Google Play, so Android warns you.
+
+NETA is safe:
+- Open source under Apache 2.0 - Copyright 2026 Mete KÖSEMAN
+- No data collection, no ads
+- You can check the code and LICENSE file in this repo
+
+How to install safely:
+1. Download NETA AI_v1.0.apk
+2. Allow "Install from unknown sources" for this file only
+3. Install
+
+If you don't trust APK, you can wait for Play Store version
+
+## ⚠️ Neden "Virüs Olabilir" Diyor?
+
+Korkma, bu virüs demek değil.
+
+Bu APK Google Play'den indirilmediği için telefonun "Bilinmeyen Kaynak" uyarısı veriyor. Her Play dışı APK'da aynı uyarı çıkar.
+
+NETA güvenlidir:
+- Apache 2.0 lisanslı, açık kaynak - Copyright 2026 Mete KÖSEMAN
+- Verilerini toplamaz, reklam yok
+- Kodu ve LICENSE dosyasını bu repoda görebilirsin
+
+Nasıl kuracaksın:
+1. NETA AI_v1.0.apk dosyasını indir
+2. "Bilinmeyen kaynaklara izin ver" de (sadece bu dosya için)
+3. Kur
+
+İstersen Play Store sürümünü bekleyebilirsin.
