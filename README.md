@@ -1,100 +1,76 @@
-EN: "NETA - Disaster Assistant that works when internet doesn't."
-TR: "NETA - İnternet yokken bile çalışan Afet Yardımcısı."
+# 🇹🇷 NETA - Afet Yardım Asistanı
+# 🇬🇧 NETA - Disaster Help Assistant
 
-Licensed under Apache 2.0 - Copyright 2026 Mete KÖSEMAN
-
-
-# NETA - Afet Yardımcısı
-
-## 📥 İNDİRMEK İÇİN BURAYA TIKLA
-### 👉 [TABLET / TELEFON İÇİN İNDİR - NETA AI_v3.1.apk](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA-AI-v3.1.apk)
-
-**Nasıl kurulur?**
-1. Yukarıdaki linke bas
-2. İndikten sonra bildirime bas
-3. "Bilinmeyen kaynaklara izin ver" de
-4. "Yükle" de, bitti!
+> Depremde internet kesilince bile çalışır. / Works even when internet is down during an earthquake.
+> Ücretsiz. Reklamsız. Açık Kaynak. / Free. No Ads. Open Source.
 
 ---
 
-## Temel Afet Özellikleri / Core Disaster Features
+## 🇹🇷 TÜRKÇE
 
-1. **Toplanma Alanı (Assembly Area — `toplanma_alanlari.json`):**
-   - **TR:** Konuma göre en yakın AFAD toplanma alanını bildirir. İnternet yokken kayıtlı afet bilgisinden yanıt verir (`"İnternet yok, kayıtlı bilgiden söylüyorum"`). Doğrulanmayan bilgilerde uydurmaz (`"Doğrulanmadı, AFAD sitesinden kontrol edelim"`).
-   - **EN:** Locates the nearest verified AFAD assembly area based on location; seamlessly falls back to saved offline shelter data when there is no internet connection.
+### 🆘 TEK TUŞLA HAYAT KURTAR
 
-2. **İlk Yardım (First Aid — `ilk_yardim.json`):**
-   - **TR:** Kanama, bayılma ve kırık durumlarında sakin, kısa ve en fazla 3 adımlı ilk yardım yönlendirmesi sunar; her zaman **"112'yi ara"** uyarısını verir.
-   - **EN:** Provides calm, concise, 3-step first aid instructions (bleeding, fainting, fracture) without unsafe medical advice, always instructing to call emergency services (`112`).
+**1. 👨‍👩‍👦 AİLEME HABER VER**
+Tek tuşla ailene haber ver.
+> "İyiyim, şu konumdayım. Merak etmeyin. Konum: [Canlı Konum]"
+> Acil durumda izin istemez, direkt gönderir.
 
-3. **Yakınlara Haber Verme (Notify Relatives — `yakinlar.json`):**
-   - **TR:** `"Anneme haber ver, iyiyim de"` komutuyla kopyalamaya hazır konum/durum mesajı oluşturur: `"İyiyim, toplanma alanındayım. Konumum: [konum]. - NETA ile gönderildi"`.
-   - **EN:** Prepares an instant copy-ready status and shelter location message for registered family contacts (`Anne`, `Baba`, `Kardeş`).
+**2. 📍 EN YAKIN GÜVENLİ YER**
+En yakın Toplanma Alanı 🏕️, Hastane 🏥, Eczane 💊'yi gösterir.
+İnternet yoksa son bilinen konuma göre gösterir.
 
----
+**3. 🧭 ŞU AN NE YAPAYIM?**
+- 🌍 Sallanıyor: Çök - Kapan - Tutun
+- 🧱 Enkaz altındayım: Bağırma, enerjini koru
+- 🏃 Dışarıdayım: Binalardan uzak dur, toplanma alanına git
 
-## Kurulum ve Çalıştırma / Quick Start
-
-```bash
-python3 neta.py
-```
-
-Açılış çıktısı: `NETA Afet Yardımcısı - Hazır`
-
-Örnek komutlar:
-- `NETA afet modu aç`
-- `Deprem oldu, nereye gideyim?`
-- `Yaralandı, ne yapayım?`
-- `Anneme haber ver, iyiyim de`
-- `NETA asker modu aç`
+### ✨ DİĞER ÖZELLİKLER
+- 📴 İnternetsiz çalışır
+- 🩹 İlk yardımda 3 adımda anlatır, her zaman "112'yi ara" der
+- 🚫 Reklam yok, veri toplamaz
+- 📱 Her telefonda çalışır
 
 ---
 
-## Lisans / License
+## 🇬🇧 ENGLISH
 
-Licensed under Apache 2.0 - Copyright 2026 Mete KÖSEMAN. Ayrıntılar için `LICENSE` dosyasına bakınız.
+### 🆘 SAVE LIFE WITH ONE TAP
 
-## ⚠️ Why does it say "Virus / Unknown Source"?
+**1. 👨‍👩‍👦 TELL MY FAMILY**
+Tell your family with one tap.
+> "I'm fine, I'm at this location. Don't worry. Location: [Live Location]"
+> No permission popup in emergency, sends directly.
 
-This is normal. This APK is not from Google Play, so Android warns you.
+**2. 📍 NEAREST SAFE PLACE**
+Shows nearest Assembly Area 🏕️, Hospital 🏥, Pharmacy 💊.
+Works with last known location if no internet.
 
-NETA is safe:
-- Open source under Apache 2.0 - Copyright 2026 Mete KÖSEMAN
-- No data collection, no ads
-- You can check the code and LICENSE file in this repo
+**3. 🧭 WHAT SHOULD I DO NOW?**
+- 🌍 Shaking: Drop - Cover - Hold On
+- 🧱 Under rubble: Don't shout, save your energy
+- 🏃 Outside: Stay away from buildings, go to assembly area
 
-How to install safely:
-1. Download NETA AI_v1.0.apk
-2. Allow "Install from unknown sources" for this file only
-3. Install
+### ✨ OTHER FEATURES
+- 📴 Works offline
+- 🩹 First aid in 3 steps, always says "Call 112"
+- 🚫 No ads, no data collection
+- 📱 Works on every phone
 
-If you don't trust APK, you can wait for Play Store version
+---
 
-## ⚠️ Neden "Virüs Olabilir" Diyor?
+## ⬇️ İNDİR / DOWNLOAD
 
-Korkma, bu virüs demek değil.
+### [📱 TABLET / TELEFON İÇİN İNDİR - NETA AI v3.0 / DOWNLOAD NETA AI v3.0](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA-AI-v3.0.apk)
 
-Bu APK Google Play'den indirilmediği için telefonun "Bilinmeyen Kaynak" uyarısı veriyor. Her Play dışı APK'da aynı uyarı çıkar.
+## 🛠️ KURULUM / INSTALL
+1. APK'yı indir / Download the APK
+2. "Bilinmeyen kaynaklara izin ver" de / Allow "Unknown Sources"
+3. Kur, aç, kullan / Install, open, use
 
-NETA güvenlidir:
-- Apache 2.0 lisanslı, açık kaynak - Copyright 2026 Mete KÖSEMAN
-- Verilerini toplamaz, reklam yok
-- Kodu ve LICENSE dosyasını bu repoda görebilirsin
+## 🤝 KATKI / CONTRIBUTE
+Fikrin varsa Issue aç, birlikte yapalım. / Have an idea? Open an Issue, let's build together.
 
-Nasıl kuracaksın:
-1. NETA AI_v1.0.apk dosyasını indir
-2. "Bilinmeyen kaynaklara izin ver" de (sadece bu dosya için)
-3. Kur
+## 📄 LİSANS / LICENSE
+Apache 2.0 - Ücretsiz, açık kaynak. / Free, open source.
 
-İstersen Play Store sürümünü bekleyebilirsin.
-
-
-
-## 🙏 Destekleri İçin Teşekkür Sunarız
-
-Özellikle;
-- **Elif Hocama,**
-- **Baki Abime,**
-- **ve Aileme,**
-
-Destekleri için teşekkür sunarız. Siz olmasaydınız NETA olmazdı. İyi ki varsınız. 🇹🇷
+**Yapan / Made by: Mete 🇹🇷**
