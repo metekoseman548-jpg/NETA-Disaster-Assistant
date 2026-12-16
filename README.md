@@ -7,7 +7,7 @@ Licensed under Apache 2.0 - Copyright 2026 Mete KÖSEMAN
 # NETA - Afet Yardımcısı
 
 ## 📥 İNDİRMEK İÇİN BURAYA TIKLA
-### 👉 [TABLET / TELEFON İÇİN İNDİR - NETA AI_v3.1-.apk](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA-AI-v3.1.apk)
+### 👉 [TABLET / TELEFON İÇİN İNDİR - NETA AI_v3.1.apk](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA-AI-v3.1.apk)
 
 **Nasıl kurulur?**
 1. Yukarıdaki linke bas
