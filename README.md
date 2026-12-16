@@ -60,7 +60,7 @@ Works with last known location if no internet.
 
 ## ⬇️ İNDİR / DOWNLOAD
 
-### [📱 TABLET / TELEFON İÇİN İNDİR - NETA AI v3.0 / DOWNLOAD NETA AI v3.0](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA-AI-v3.0.apk)
+### [📱 TABLET / TELEFON İÇİN İNDİR - NETA AI v3.0 / DOWNLOAD NETA AI v3.0](https://github.com/metekoseman548-jpg/NETA-Disaster-Assistant/raw/main/NETA%20AI_v3.0.apk)
 
 ## 🛠️ KURULUM / INSTALL
 1. APK'yı indir / Download the APK
